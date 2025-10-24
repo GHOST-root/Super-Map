@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Map</title>
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+
+<!-- Navbar -->
+    <nav class="navbar">
+      <div class="container-fluid">
+
+        <div class="nav-content container d-flex justify-content-between align-items-center">
+
+          <div class="nav-logo">
+            <img src="./img/logo.png" alt="">
+          </div>
+
+          <div class="nav-links d-none d-lg-flex d-flex gap-5">
+            <a href="">Mahsulotlar </a>
+            <a href="">Yechimlar </a>
+            <a href="">Qo'llab-quvvatlash </a>
+            <a href="">Batafsil </a>
+          </div>
+
+          <div class="nav-ico d-none d-lg-flex d-flex gap-3">
+            <i class="fa-solid fa-earth-africa"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+
+        </div>
+
+        <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><img src="./img/logo.png" alt=""></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+
+          <div class="offcanvas-body">
+
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Mahsulotlar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Yechimlar</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Qo'llab-quvvatlash</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Batafsil</a>
+              </li>
+            </ul>
+            
+          </div>
+
+        </div>
+
+      </div>
+
+    </nav>
+<!-- Navbar end -->
+
+
+<!-- Header -->
+    <div class="container-fluid header d-flex justify-content-center align-items-center">
+      <h1 class="header-text">Xizmatlar va mahsulotlar</h1>
+    </div>
+<!-- Header end -->
+
+
+    <h1 class="container text-center yer mt-5">Yer kadastri</h1>
+
+
+<!-- Kadastr -->
+    <div class="container-fluid justify-content-center align-items-center">
+
+      <div class="row g-3">
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/83f9bd6283496bf0ac5b56dae5f3f1448808aa12.png" alt="ko'chmas mulk">
+            <h5>Ko‘chmas mulkni<br>shakllantirish</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/Map Marker.png" alt="kadastr indeksi">
+            <h5>Kadastr indeksi<br>xaritalarini ishlab chiqarish</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/Land Surveying.png" alt="geodeziya">
+            <h5>Geodeziya va<br>xaritalash</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/Address.png" alt="kommunal xizmatlar">
+            <h5>Kommunal xizmatlar<br>xaritasi</h5>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+<!-- Kadastr end -->
+
+
+    <h1 class="container text-center yer mt-5">Qishloq Xo'jaligi</h1>
+
+
+<!-- qx -->
+    <div class="container-fluid justify-content-center align-items-center">
+
+      <div class="row g-3">
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/qx1.png" alt="ko'chmas mulk">
+            <h5>Xosildorlik<br>dinamikasi monitoringi</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/qx2.png" alt="kadastr indeksi">
+            <h5>Ekin turlarini tasniflash <br>
+              xaritasini ishlab chiqish</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/qx3.png" alt="geodeziya">
+            <h5>Tuproq <br>
+holatini baholash</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/qx4.png" alt="kommunal xizmatlar">
+            <h5>Hosildorlikni <br>
+bashorat qilish</h5>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+<!-- qx end -->
+
+
+<h1 class="container text-center yer mt-5">Suv Resurslarini Boshqarish</h1>
+
+
+<!-- suv -->
+    <div class="container-fluid justify-content-center align-items-center">
+
+      <div class="row g-3">
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/s1.png" alt="ko'chmas mulk">
+            <h5>Suv toshqini xaritasini <br> tuzish va monitoringi</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/s2.png" alt="kadastr indeksi">
+            <h5>Gidrologik <br> modellashtirish</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/s3.png" alt="geodeziya">
+            <h5>Qurg'oqchilik <br> monitoringi</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/s4.png" alt="kommunal xizmatlar">
+            <h5>Suvning ifloslanishini <br> nazorat qilish</h5>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+<!-- suv end -->
+
+
+<h1 class="container text-center yer mt-5">Ekologiya va atrof-muhit</h1>
+
+
+<!-- eco -->
+    <div class="container-fluid justify-content-center align-items-center">
+
+      <div class="row g-3">
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/e1.png" alt="ko'chmas mulk">
+            <h5>O'rmon <br> xo'jaligi</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/e2.png" alt="kadastr indeksi">
+            <h5>Atmosferaning <br> ifloslanishi monitoringi</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/e3.png" alt="geodeziya">
+            <h5>Ifloslanish <br> monitoringi: poligonlar</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/e4.png" alt="kommunal xizmatlar">
+            <h5>Iqlim o'zgarishi <br> ta'siri monitoringi</h5>
+          </div>
+        </div>
+        
+        <div class="container-fluid">
+
+          <div class="row">
+
+            <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/e5.png" alt="kommunal xizmatlar">
+               <h5>Vegetatsiya <br> dinamikasi</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/e6.png" alt="kommunal xizmatlar">
+               <h5>O‘simlik va hayvonot <br> dunyosini kuzatish va xaritalash</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/e7.png" alt="kommunal xizmatlar">
+               <h5>AIga asoslangan boshqaruv paneli <br> yordamida ma'lumotlarni boshqarish</h5>
+            </div>
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+<!-- eco end -->
+
+
+<h1 class="container text-center yer mt-5">Qurilish Sohasi</h1>
+
+
+<!-- qurilish -->
+    <div class="container-fluid justify-content-center align-items-center">
+
+          <div class="row">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/q1.png" alt="kommunal xizmatlar">
+               <h5>Yerdan foydalanishni <br> rejalashtirish va rayonlashtirish</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/q2.png" alt="kommunal xizmatlar">
+               <h5>Qurilish loyihalari uchun <br> mos joylarni tanlash va baholash</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/q3.png" alt="kommunal xizmatlar">
+               <h5>Infratuzilmani <br> rejalashtirish</h5>
+            </div>
+          </div>
+
+          </div>
+
+          <div class="row d-flex flex-wrap justify-content-center align-items-center">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/q4.png" alt="kommunal xizmatlar">
+               <h5>Ko'chmas mulk <br> bozori tahlili</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/q5.png" alt="kommunal xizmatlar">
+               <h5>Suv toshqinini xaritalash <br> va xavfni baholash</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/q6.png" alt="kommunal xizmatlar">
+               <h5>BIM+3DGAT <br> xizmati</h5>
+            </div>
+          </div>
+
+          </div>
+
+        </div>
+<!-- qurilish end -->
+
+
+<h1 class="container text-center yer mt-5">Sun'iy intellekt</h1>
+
+
+<!-- ai -->
+    <div class="container-fluid justify-content-center align-items-center">
+
+      <div class="row g-3">
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/a1.png" alt="ko'chmas mulk">
+            <h5>GIS ML asosida <br> jinoyatlarni tahlil qilish</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/a2.png" alt="kadastr indeksi">
+            <h5>Infratuzilma ta'sirida <br> uy-joy narxlarini baholash</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/a3.png" alt="geodeziya">
+            <h5>Ob'ektni aniqlash: <br> ta’mirtalab yo'llar</h5>
+          </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+          <div class="service-box">
+            <img src="./img/a4.png" alt="kommunal xizmatlar">
+            <h5>AI + AR <br> maʼlumot toʻplash</h5>
+          </div>
+        </div>
+        
+        <div class="container-fluid">
+
+          <div class="row">
+
+            <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/a5.png" alt="kommunal xizmatlar">
+               <h5>AI uchun fazoviy tahlil: <br> geografik chegara asosidagi <br> yo'l harakati buzilishi monitori</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/a6.png" alt="kommunal xizmatlar">
+               <h5>AI uchun fazoviy <br> vizualizatsiya: Yo`l harakati <br> monitoringi vizualizatsiyasi</h5>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="service-box">
+               <img src="./img/a7.png" alt="kommunal xizmatlar">
+               <h5>Shahar boshqaruvi uchun <br> turli burchaklardan suratga olish <br>(oblique photography) modeli</h5>
+            </div>
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+<!-- ai end -->
+
+
+<!-- ne -->
+    <div class="conatiner-fluid foot-top"></div>
+<!-- ne end -->
+
+
+<!-- footer -->
+    <div class="container-fluid d-flex justify-content-center gap-5 footer">
+
+        <div class="row d-flex gap-5 f-links">
+
+          <div class="col d-flex flex-column gap-3">
+            <h1>SuperMap GIS</h1>
+            <a href="">Bulutli GIS serveri</a>
+            <a href="">Edge GIS serveri</a>
+            <a href="">KOMPYUTER uchun GIS terminali</a>
+            <a href="">Internet uchun GIS terminali</a>
+            <a href="">Mobil qurilmalar uchun GIS terminali</a>
+          </div>
+
+          <div class="col d-flex flex-column gap-3">
+            <h1>Qo'llab-Quvvatlash</h1>
+            <a href="">Yuklab olish va onlayn yordam </a>
+            <a href="">Maqolalar </a>
+            <a href="">Ko'p so'raladigan savollar </a>
+            <a href="">Sinov litsenziyasi </a>
+          </div>
+
+          <div class="col d-flex flex-column gap-3">
+            <h1>Voqealar</h1>
+            <a href="">GTC 2019 </a>
+            <a href="">GIS Contest </a>
+            <a href="">GTC 2018 </a>
+            <a href="">GTC 2017 </a>
+          </div>
+
+          <div class="col">
+            <div class="row justify-content-center align-items-center">
+              <div class="col justify-content-center align-items-center">
+                <i class="fa-brands fa-linkedin"></i>
+              </div>
+              <div class="col justify-content-center align-items-center">
+                <i class="fa-brands fa-square-facebook"></i>
+              </div>
+            </div>
+
+            <div class="row justify-content-center align-items-center">
+              <div class="col justify-content-center align-items-center">
+                <i class="fa-brands fa-twitter"></i>
+              </div>
+              <div class="col justify-content-center align-items-center">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+
+            <div class="row justify-content-center align-items-center">
+              <div class="col justify-content-center align-items-center">
+                <i class="fa-brands fa-youtube"></i>
+              </div>
+              <div class="col justify-content-center align-items-center">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+    </div>
+
+<!-- footer end -->
+
+
+      <script src="./bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+*{
+    /* border: 1px solid red; */
+}
+
+
+.nav-links a{
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.header{
+    background-image: url(./img/header.jpg);
+    filter: contrast(-50%);
+    height: 600px;   
+    background-position: center;
+    background-size: cover;
+}
+
+.header {
+  position: relative;
+  background-image: url("./img/header.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white; /* Matn oppoq tursin */
+  text-align: center;
+}
+
+/* qoraytiruvchi qatlam */
+.header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* 0.5 ni istalgancha o‘zgartirasiz */
+  z-index: 1;
+}
+
+/* Matn ustida turishi uchun */
+.header h1 {
+  position: relative;
+  z-index: 2;
+}
+
+
+.header-text{
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 59.88px;
+    color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .header-text {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-text {
+        font-size: 24px;
+    }
+    
+}
+
+.service-box {
+    text-align: center;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin-bottom: 60px; */
+}
+
+.service-box img {
+      width: 70px;
+      height: auto;
+      margin-bottom: 15px;
+}
+
+.service-box h5 {
+      font-weight: 600;
+      line-height: 1.4;
+      color: #000;
+}
+
+.outer-border {
+      border: 2px solid red;
+      padding: 20px;
+      margin: 20px;
+}
+
+.col-md-3{
+    margin-bottom: 60px;
+}
+
+.col-4{
+    margin-bottom: 60px;
+}
+
+.col{
+    margin-bottom: 60px;
+}
+
+.foot-top{
+    margin-top: 150px;
+    background-image: url(./img/footer.png);
+    height: 518px;
+    opacity: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+.footer{
+    padding: 50px;
+    background-color: #EDF0F1;
+}
+
+.footer i{
+    font-size: 28px;
+}
+
+.footer a{
+    font-family: Arial;
+    font-weight: 400;
+    font-style: Narrow;
+    font-size: 14px;
+    line-height: 22.75px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #282828;
+    text-decoration: none;
+}
+
+.yer{
+    font-family: Arial;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 66px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #000000;
+    margin-bottom: 50px
+}
